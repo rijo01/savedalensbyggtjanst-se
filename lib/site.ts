@@ -1,0 +1,45 @@
+export const site = {
+  name: "Sävedalens Byggtjänst",
+  legalName: "Sävedalens Byggtjänst AB",
+  orgNumber: "556609-0956",
+  founded: "2001-05-02",
+  foundedYear: 2001,
+  employees: 3,
+  phone: "070-595 51 20",
+  phoneHref: "tel:+46705955120",
+  phoneDisplay: "070-595 51 20",
+  email: "info@savedalensbyggtjanst.se",
+  emailTo: "mats@savedalensbyggtjanst.se",
+  contactPerson: "Mats Norén",
+  address: {
+    street: "Mimersvägen 36D",
+    zip: "433 61",
+    city: "Sävedalen",
+    region: "Västra Götalands län",
+    country: "SE",
+  },
+  geo: { lat: 57.7372, lng: 12.0497 },
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://savedalensbyggtjanst.se",
+  vercelUrl: "https://savedalensbyggtjanst-se.vercel.app",
+  gaId: process.env.NEXT_PUBLIC_GA_ID || "G-WG6EYHSBXF",
+  areas: [
+    { slug: "savedalen", name: "Sävedalen" },
+    { slug: "partille", name: "Partille" },
+    { slug: "jonsered", name: "Jonsered" },
+    { slug: "ojersjo", name: "Öjersjö" },
+    { slug: "molnlycke", name: "Mölnlycke" },
+    { slug: "goteborg", name: "Göteborg" },
+  ],
+  services: [
+    { slug: "snickeri", name: "Snickeri", short: "Finsnickeri, byggsnickeri och inredningssnickeri av yrkesutbildade snickare." },
+    { slug: "ombyggnation", name: "Ombyggnation", short: "Ombyggnad av hus, lägenhet och lokal med ordning och reda från första dagen." },
+    { slug: "tillbyggnation", name: "Tillbyggnation", short: "Tillbyggnad av villa, garage och förråd – vi sköter ritning, bygglov och bygge." },
+    { slug: "fasad", name: "Fasad", short: "Fasadrenovering, panelbyte och målning som håller i decennier." },
+    { slug: "altan", name: "Altan", short: "Altanbygge i tryckimpregnerat, lärk eller komposit – byggt för Västkustens väder." },
+    { slug: "uterum", name: "Uterum", short: "Uterum och inglasningar som ger ett extra rum året runt." },
+    { slug: "byggentreprenad", name: "Byggentreprenad", short: "Total- och generalentreprenad med en kontaktperson hela vägen." },
+  ],
+} as const;
+
+export type AreaSlug = (typeof site.areas)[number]["slug"];
+export type ServiceSlug = (typeof site.services)[number]["slug"];

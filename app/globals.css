@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter-tight), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-paper: #f6f1ea;
+  --color-paper-2: #ede5d8;
+  --color-ink: #161311;
+  --color-ink-2: #2a2522;
+  --color-ink-soft: #4a423d;
+  --color-stone: #79706a;
+  --color-line: #d8cfc1;
+  --color-copper: #c8521a;
+  --color-copper-dark: #a8430f;
+  --color-moss: #5d6a3e;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); line-height: 1.02; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.875rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; }
+h3 { font-size: clamp(1.375rem, 2.5vw, 1.875rem); line-height: 1.2; }
+h4 { font-size: 1.25rem; line-height: 1.3; }
+
+p, li { color: var(--color-ink-soft); }
+
+a { color: inherit; text-underline-offset: 3px; }
+
+.prose-editorial p {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--color-ink-2);
+  margin-block: 1.05em;
+}
+.prose-editorial p:first-of-type::first-line {
+  letter-spacing: 0.02em;
+}
+.prose-editorial h2 { margin-top: 2.5em; margin-bottom: 0.7em; }
+.prose-editorial h3 { margin-top: 2em; margin-bottom: 0.5em; }
+.prose-editorial ul { margin-block: 1em; padding-left: 1.25rem; list-style: disc; }
+.prose-editorial ul li { margin-block: 0.35em; line-height: 1.6; }
+.prose-editorial strong { color: var(--color-ink); font-weight: 600; }
+
+.serif-italic { font-family: var(--font-serif); font-style: italic; }
+
+::selection { background: var(--color-copper); color: var(--color-paper); }
+
+.hairline { border-color: var(--color-line); }
